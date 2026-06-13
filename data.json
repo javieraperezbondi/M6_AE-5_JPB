@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "nombre": "JavaScript",
+    "duracion": "40 horas",
+    "nivel": "Basico",
+    "profesor": "Carlos Soto",
+    "cupos": 50
+  },
+  {
+    "id": 3,
+    "nombre": "React",
+    "duracion": "60 horas",
+    "nivel": "Intermedio",
+    "profesor": "Luis Torres",
+    "cupos": 20
+  },
+  {
+    "id": 4,
+    "nombre": "MySQL",
+    "duracion": "35 horas",
+    "nivel": "Basico",
+    "profesor": "Maria Lopez",
+    "cupos": 40
+  },
+  {
+    "id": 5,
+    "nombre": "Python",
+    "duracion": "45 horas",
+    "nivel": "Avanzado",
+    "profesor": "Pedro Diaz",
+    "cupos": 15
+  },
+  {
+    "id": 6,
+    "name": "Add your name in the body"
+  },
+  {
+    "id": 7,
+    "nombre": "Angular",
+    "duracion": "30 horas",
+    "nivel": "Basico",
+    "profesor": "Jorge Silva",
+    "cupos": 18
+  },
+  {
+    "id": 8,
+    "nombre": "Angular",
+    "duracion": "30 horas",
+    "nivel": "Basico",
+    "profesor": "Jorge Silva",
+    "cupos": 18
+  }
+]
